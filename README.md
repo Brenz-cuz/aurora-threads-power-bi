@@ -33,10 +33,10 @@ Dollar values are rounded as displayed on the dashboard. Payment shares are base
 
 ## Data and tools
 
-**Tools** — Power BI Desktop, Power Query and DAX.
+**Tools** - Power BI Desktop, Power Query and DAX.
 
-**Data** — Retail transaction records with date, store, product, category, product target gender, quantity, sales amount, customer ID, discount and payment type.
+**Data** - Retail transaction records with date, store, product, category, product target gender, quantity, sales amount, customer ID, discount and payment type.
 
-[View the Power BI fields screenshot](power-bi-fields.webp).
+[View the Power BI fields screenshot](power-bi-fields.png).
 
-This repository contains the case study and dashboard screenshots. The interactive Power BI report (.pbix) and source dataset are unavailable in this repository.
+This repository contains the case study and dashboard screenshots.
