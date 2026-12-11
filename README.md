@@ -13,11 +13,11 @@ I built a Power BI dashboard to help Aurora Threads Boutique track sales across 
 | Stores | 3 |
 | Customers | 31 |
 
-## What I did
+## How I built it
 
-- Reviewed transaction records for missing values and potential duplicates. In Power Query, I checked date and numeric types and reviewed store, product, category, payment and customer labels for consistency.
-- Used Power BI data modelling and DAX to report revenue, units sold, store count and customer count.
-- Built visuals for product rankings, daily revenue, revenue by product target gender and payment method, and customer-level revenue and quantity. Added store slicers so the same metrics could be reviewed by location.
+I prepared the transaction data in Power Query and used DAX to report revenue, units, customers and stores. Store slicers let users compare product, payment and customer activity across locations.
+
+[Methodology](docs/methodology.md) · [DAX measures](docs/dax-measures.md)
 
 ## Key findings
 
@@ -40,24 +40,3 @@ Dollar values are rounded as displayed on the dashboard. Payment shares are base
 [View the Power BI fields screenshot](power-bi-fields.webp).
 
 This repository contains the case study and dashboard screenshots. The interactive Power BI report (.pbix) and source dataset are unavailable in this repository.
-
-
-## Methodology
-
-1. **Prepare transaction data in Power Query.** Review blanks and possible duplicates. Check the Date, Quantity, Sales Amount and Discount types, and review the consistency of customer IDs, store names, product categories and payment labels.
-2. **Define the reporting metrics.** Aggregate transaction-level revenue and quantity. Count distinct customer IDs and stores within the selected scope. Check how the source records discounts before deriving revenue from sales amounts.
-3. **Analyse performance.** Compare daily sales and revenue by category, product, target gender and payment type. Use the customer table to compare spending and units, and the store slicer to narrow the analysis to a selected location.
-
-## Calculated measures (DAX)
-
-These examples show the calculation logic. The report file was unavailable to verify the original expressions or table name. Replace the illustrative `Transactions` table name with the model's actual name. The revenue example assumes `Sales Amount` already holds the revenue value for each row. If it is a pre-discount figure, use the verified row-level revenue field instead.
-
-| Measure | Example DAX | Meaning |
-| --- | --- | --- |
-| Total Revenue | `SUM('Transactions'[Sales Amount])` | Revenue in the current filter context |
-| Total Quantity Sold | `SUM('Transactions'[Quantity])` | Units sold |
-| Number of Stores | `DISTINCTCOUNTNOBLANK('Transactions'[Store])` | Distinct stores with transaction rows in the current selection |
-| Total Customers | `DISTINCTCOUNTNOBLANK('Transactions'[Customer ID])` | Distinct identified customers in the current selection |
-| Payment Revenue Share | `DIVIDE([Total Revenue], CALCULATE([Total Revenue], REMOVEFILTERS('Transactions'[Payment Type])))` | Revenue for the current payment type divided by revenue across all payment types, keeping other filters such as store |
-
-Use the same revenue measure with Product, Category, Date or Customer ID on the visual to calculate revenue for each group. Format Payment Revenue Share as a percentage.
