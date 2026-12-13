@@ -30,7 +30,6 @@ I prepared the transaction data in Power Query and used DAX to report revenue, u
 | Cash (30.56%) and online payments (30.10%) together accounted for 60.66% of revenue. | Compare payment mix by store and use transaction counts to assess how frequently each method is used. |
 | Daily revenue ranged from roughly $2K to $24K in the view shown. | Compare peak days with store activity and promotional records to investigate what drove the variation. |
 
-Dollar values are rounded as displayed on the dashboard. Payment shares are based on revenue. The customer table compares spending and units purchased. Measuring purchase frequency would require counting purchases by customer.
 
 ## Data and tools
 
