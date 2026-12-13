@@ -37,6 +37,4 @@ I prepared the transaction data in Power Query and used DAX to report revenue, u
 
 **Data** - Retail transaction records with date, store, product, category, product target gender, quantity, sales amount, customer ID, discount and payment type.
 
-[View the Power BI fields screenshot](power-bi-fields.png).
-
 This repository contains the case study and dashboard screenshots.
