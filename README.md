@@ -2,7 +2,7 @@
 
 I built a Power BI dashboard to help Aurora Threads Boutique track sales across three stores and see which products, categories and customers contribute most to revenue. Store slicers let users explore performance for Store A, Store B and Store C.
 
-![Aurora Threads Boutique Power BI dashboard showing sales KPIs, product rankings, daily revenue and customer purchases](aurora-threads-dashboard.png
+![Aurora Threads Boutique Power BI dashboard showing sales KPIs, product rankings, daily revenue and customer purchases](aurora-threads-dashboard-power-bi.png
 )
 
 ## Sales overview
